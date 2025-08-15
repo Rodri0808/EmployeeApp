@@ -1,0 +1,550 @@
+[
+  {
+    "id": "1",
+    "name": "Laura Martínez",
+    "position": "Atención al Cliente",
+    "description": "Encargada de la comunicación directa con los clientes, resolución de dudas y gestión de incidencias.",
+    "direction": "DIRECCION DE COMERCIALIZACION",
+    "reportsTo": "Gerente de Servicio al Cliente",
+    "plant": "Planta 4",
+    "education": {
+      "degree": "Licenciatura en Comunicación",
+      "experience": "5 años en atención a clientes en empresas de tecnología.",
+      "skills": [
+        "Empatía",
+        "Resolución de conflictos",
+        "Comunicación efectiva",
+        "CRM (Salesforce)"
+      ],
+      "observation": "Laura es muy proactiva y empática con los clientes."
+    },
+    "generalFunctions": [
+      "Atender llamadas y correos electrónicos de clientes.",
+      "Proporcionar información sobre productos y servicios.",
+      "Registrar y dar seguimiento a las quejas de los clientes."
+    ],
+    "specificFunctions": [
+      "Gestión de tickets de soporte técnico.",
+      "Realización de encuestas de satisfacción.",
+      "Colaboración con el equipo de ventas para promociones."
+    ],
+    "imageUrl": "https://placehold.co/100x100/AEC6CF/ffffff?text=LM"
+  },
+  {
+    "id": "2",
+    "name": "David Padilla",
+    "position": "CEO",
+    "description": "Líder estratégico de la empresa, responsable de la visión y dirección general.",
+    "direction": "PRESIDENTE DEL CONSEJO",
+    "reportsTo": "Consejo de Administración",
+    "plant": "Of. Corp.",
+    "education": {
+      "degree": "Maestría en Administración de Empresas (MBA)",
+      "experience": "15 años liderando empresas del sector energético.",
+      "skills": [
+        "Liderazgo estratégico",
+        "Negociación",
+        "Gestión financiera",
+        "Planeación a largo plazo"
+      ],
+      "observation": "David tiene una visión clara y un liderazgo inspirador."
+    },
+    "generalFunctions": [
+      "Definir la estrategia y objetivos de la empresa.",
+      "Supervisar todas las operaciones.",
+      "Representar a la empresa en eventos externos."
+    ],
+    "specificFunctions": [
+      "Desarrollo de nuevas alianzas estratégicas.",
+      "Gestión de relaciones con inversores.",
+      "Toma de decisiones clave para el crecimiento."
+    ],
+    "imageUrl": "https://placehold.co/100x100/FFD700/000000?text=DP"
+  },
+  {
+    "id": "3",
+    "name": "Ana García",
+    "position": "Desarrolladora Frontend",
+    "description": "Responsable del desarrollo y mantenimiento de la interfaz de usuario de las aplicaciones web.",
+    "direction": "DIRECCION DE OPERACIONES",
+    "reportsTo": "Líder de Desarrollo Web",
+    "plant": "Planta 5",
+    "education": {
+      "degree": "Ingeniería en Sistemas Computacionales",
+      "experience": "4 años desarrollando interfaces modernas para aplicaciones SaaS.",
+      "skills": [
+        "React.js",
+        "Diseño responsivo",
+        "UI/UX",
+        "Pruebas de interfaz"
+      ],
+      "observation": "Ana es muy detallista y tiene un gran ojo para el diseño."
+    },
+    "generalFunctions": [
+      "Codificar interfaces de usuario responsivas.",
+      "Optimizar el rendimiento de las aplicaciones web.",
+      "Colaborar con el equipo de diseño para implementar la UI/UX."
+    ],
+    "specificFunctions": [
+      "Implementar componentes React.",
+      "Realizar pruebas unitarias y de integración.",
+      "Mantener la documentación técnica del frontend."
+    ],
+    "imageUrl": "https://placehold.co/100x100/DDA0DD/ffffff?text=AG"
+  },
+  {
+    "id": "4",
+    "name": "Carlos Ruiz",
+    "position": "Gerente de Proyectos",
+    "description": "Encargado de planificar, ejecutar y cerrar proyectos, asegurando que se cumplan los objetivos y plazos.",
+    "direction": "GERENCIA DE OPERACIONES",
+    "reportsTo": "Director de Operaciones",
+    "plant": "Planta 7",
+    "education": {
+      "degree": "Ingeniería Industrial",
+      "experience": "8 años gestionando proyectos industriales.",
+      "skills": [
+        "Gestión de proyectos (PMI)",
+        "Control de riesgos",
+        "Comunicación efectiva",
+        "Scrum y metodologías ágiles"
+      ],
+      "observation": "Carlos es un excelente organizador y comunicador."
+    },
+    "generalFunctions": [
+      "Definir el alcance del proyecto y los objetivos.",
+      "Gestionar los recursos y el presupuesto del proyecto.",
+      "Comunicar el progreso del proyecto a las partes interesadas."
+    ],
+    "specificFunctions": [
+      "Crear y mantener cronogramas de proyecto.",
+      "Identificar y mitigar riesgos.",
+      "Facilitar reuniones de equipo y resolución de conflictos."
+    ],
+    "imageUrl": "https://placehold.co/100x100/87CEEB/ffffff?text=CR"
+  },
+  {
+    "id": "5",
+    "name": "Sofía López",
+    "position": "Diseñadora Gráfica",
+    "description": "Responsable del diseño visual de la identidad de marca y materiales gráficos.",
+    "direction": "DIR. DE TALENTO HUMANO SEGURIDAD Y COMUNICACIÓN CORPORATIVA",
+    "reportsTo": "Coordinador de Comunicación",
+    "plant": "Of. Corp.",
+    "education": {
+      "degree": "Licenciatura en Diseño Gráfico",
+      "experience": "6 años creando identidad visual corporativa.",
+      "skills": [
+        "Figma",
+        "Adobe Suite",
+        "Diseño editorial",
+        "Diseño de campañas digitales"
+      ],
+      "observation": "Sofía es creativa, innovadora y muy profesional."
+    },
+    "generalFunctions": [
+      "Diseñar contenido visual para redes sociales y web.",
+      "Mantener la coherencia visual de la marca.",
+      "Colaborar con marketing y desarrollo."
+    ],
+    "specificFunctions": [
+      "Diseño de banners, flyers y presentaciones.",
+      "Creación de prototipos visuales en Figma.",
+      "Edición de video para campañas digitales."
+    ],
+    "imageUrl": "https://placehold.co/100x100/FF69B4/ffffff?text=SL"
+  },
+  {
+    "id": "6",
+    "name": "Marco Torres",
+    "position": "Desarrollador Backend",
+    "description": "Encargado de la lógica del servidor, las bases de datos y la API de la aplicación.",
+    "direction": "DIRECCION DE OPERACIONES",
+    "reportsTo": "Jefe de Desarrollo de Sistemas",
+    "plant": "Planta 5",
+    "education": {
+      "degree": "Ingeniería en Computación",
+      "experience": "5 años desarrollando servicios backend robustos.",
+      "skills": [
+        "Node.js",
+        "PostgreSQL",
+        "REST APIs",
+        "Seguridad en aplicaciones"
+      ],
+      "observation": "Marco es experto en soluciones técnicas complejas."
+    },
+    "generalFunctions": [
+      "Diseñar y mantener la arquitectura del servidor.",
+      "Asegurar el rendimiento y escalabilidad de las aplicaciones.",
+      "Integrar APIs y servicios externos."
+    ],
+    "specificFunctions": [
+      "Desarrollo en Node.js y PostgreSQL.",
+      "Implementación de autenticación y autorización.",
+      "Creación de endpoints RESTful."
+    ],
+    "imageUrl": "https://placehold.co/100x100/2F4F4F/ffffff?text=MT"
+  },
+  {
+    "id": "7",
+    "name": "Isabel Mendoza",
+    "position": "Recursos Humanos",
+    "description": "Responsable de procesos de contratación, desarrollo de personal y clima laboral.",
+    "direction": "GERENCIA DE REC. HUMANOS Y REL. LABORALES",
+    "reportsTo": "Gerente de Recursos Humanos",
+    "plant": "Of. Corp.",
+    "education": {
+      "degree": "Psicología Organizacional",
+      "experience": "7 años en gestión de talento humano.",
+      "skills": [
+        "Entrevistas",
+        "Onboarding",
+        "Evaluaciones de desempeño",
+        "Gestión de clima laboral"
+      ],
+      "observation": "Isabel tiene excelente trato con el personal."
+    },
+    "generalFunctions": [
+      "Publicar vacantes y filtrar candidatos.",
+      "Organizar capacitaciones internas.",
+      "Supervisar el cumplimiento del reglamento interno."
+    ],
+    "specificFunctions": [
+      "Entrevistas y onboarding de nuevos empleados.",
+      "Gestión de nóminas y beneficios.",
+      "Evaluaciones de desempeño trimestrales."
+    ],
+    "imageUrl": "https://placehold.co/100x100/8FBC8F/ffffff?text=IM"
+  },
+  {
+    "id": "8",
+    "name": "Luis Herrera",
+    "position": "Analista de Datos",
+    "description": "Encargado de recopilar, analizar y visualizar datos para la toma de decisiones.",
+    "direction": "DIRECCION DE FINANZAS Y ADMINISTRACION",
+    "reportsTo": "Coordinador de Inteligencia de Negocio",
+    "plant": "Planta 6",
+    "education": {
+      "degree": "Licenciatura en Ciencia de Datos",
+      "experience": "6 años trabajando en analítica empresarial.",
+      "skills": ["Python", "Power BI", "SQL", "Automatización de reportes"],
+      "observation": "Luis transforma datos en decisiones estratégicas."
+    },
+    "generalFunctions": [
+      "Diseñar dashboards interactivos.",
+      "Interpretar métricas clave de negocio.",
+      "Proponer mejoras basadas en datos."
+    ],
+    "specificFunctions": [
+      "Uso de Power BI y Python para análisis.",
+      "Extracción de datos desde SQL y APIs.",
+      "Automatización de reportes semanales."
+    ],
+    "imageUrl": "https://placehold.co/100x100/4682B4/ffffff?text=LH"
+  },
+  {
+    "id": "9",
+    "name": "Patricia Sánchez",
+    "position": "Coordinadora de Calidad",
+    "description": "Encargada de supervisar los estándares de calidad en procesos y productos.",
+    "direction": "DIRECCION DE CALIDAD",
+    "reportsTo": "Director de Calidad",
+    "plant": "Planta 7",
+    "education": {
+      "degree": "Ingeniería Química",
+      "experience": "9 años en aseguramiento de calidad industrial.",
+      "skills": [
+        "Normas ISO 9001",
+        "Auditorías internas",
+        "Gestión documental",
+        "Análisis estadístico de calidad"
+      ],
+      "observation": "Patricia es meticulosa y comprometida con la mejora continua."
+    },
+    "generalFunctions": [
+      "Monitorear el cumplimiento de normas de calidad.",
+      "Coordinar auditorías internas y externas.",
+      "Capacitar al personal en procedimientos de calidad."
+    ],
+    "specificFunctions": [
+      "Revisión de reportes de no conformidad.",
+      "Elaboración de planes de mejora.",
+      "Seguimiento a acciones correctivas."
+    ],
+    "imageUrl": "https://placehold.co/100x100/32CD32/ffffff?text=PS"
+  },
+  {
+    "id": "10",
+    "name": "Eduardo Ríos",
+    "position": "Ingeniero de Mantenimiento",
+    "description": "Responsable de garantizar la operatividad de maquinaria e instalaciones.",
+    "direction": "GERENCIA DE MANTENIMIENTO",
+    "reportsTo": "Jefe de Mantenimiento Planta 5",
+    "plant": "Planta 5",
+    "education": {
+      "degree": "Ingeniería Mecánica",
+      "experience": "6 años en mantenimiento preventivo y correctivo.",
+      "skills": [
+        "PLC",
+        "Electromecánica",
+        "Mantenimiento predictivo",
+        "Gestión de órdenes de trabajo"
+      ],
+      "observation": "Eduardo es resolutivo y experto en diagnóstico de fallas técnicas."
+    },
+    "generalFunctions": [
+      "Supervisar actividades de mantenimiento preventivo.",
+      "Atender fallas técnicas urgentes.",
+      "Coordinar con proveedores de refacciones."
+    ],
+    "specificFunctions": [
+      "Registro en sistema CMMS.",
+      "Análisis de causa raíz.",
+      "Control de stock de refacciones."
+    ],
+    "imageUrl": "https://placehold.co/100x100/696969/ffffff?text=ER"
+  },
+  {
+    "id": "11",
+    "name": "Gabriela Núñez",
+    "position": "Encargada de Compras Nacionales",
+    "description": "Gestiona la adquisición de materiales e insumos a nivel nacional.",
+    "direction": "GERENCIA DE ABASTECIMIENTOS",
+    "reportsTo": "Gerente de Abastecimientos",
+    "plant": "Planta 6",
+    "education": {
+      "degree": "Licenciatura en Comercio",
+      "experience": "7 años en compras industriales.",
+      "skills": [
+        "Negociación",
+        "ERP (SAP)",
+        "Logística de entrada",
+        "Análisis de proveedores"
+      ],
+      "observation": "Gabriela mantiene excelentes relaciones con proveedores clave."
+    },
+    "generalFunctions": [
+      "Cotizar y comparar precios de proveedores.",
+      "Emitir órdenes de compra.",
+      "Supervisar tiempos de entrega."
+    ],
+    "specificFunctions": [
+      "Validación de requisiciones.",
+      "Evaluación de desempeño de proveedores.",
+      "Reducción de costos en adquisiciones."
+    ],
+    "imageUrl": "https://placehold.co/100x100/8B4513/ffffff?text=GN"
+  },
+  {
+    "id": "12",
+    "name": "Ricardo Medina",
+    "position": "Supervisor de Producción",
+    "description": "Coordina al personal de línea para cumplir con la producción diaria.",
+    "direction": "GERENCIA DE PRODUCCION",
+    "reportsTo": "Gerente de Producción",
+    "plant": "Planta 3",
+    "education": {
+      "degree": "Ingeniería Industrial",
+      "experience": "8 años liderando turnos en planta.",
+      "skills": [
+        "Manejo de personal",
+        "Lean Manufacturing",
+        "Control de procesos",
+        "Seguridad industrial"
+      ],
+      "observation": "Ricardo motiva al equipo y garantiza la eficiencia de la línea."
+    },
+    "generalFunctions": [
+      "Supervisar turnos y personal operativo.",
+      "Monitorear métricas de producción.",
+      "Reportar incidencias de línea."
+    ],
+    "specificFunctions": [
+      "Verificación de calidad en proceso.",
+      "Cumplimiento del programa diario.",
+      "Capacitación continua al personal."
+    ],
+    "imageUrl": "https://placehold.co/100x100/00CED1/ffffff?text=RM"
+  },
+  {
+    "id": "13",
+    "name": "Liliana Torres",
+    "position": "Contadora General",
+    "description": "Lleva el control contable, declaraciones fiscales y conciliaciones bancarias.",
+    "direction": "CONTRALORIA",
+    "reportsTo": "Contralor General",
+    "plant": "Of. Corp.",
+    "education": {
+      "degree": "Contaduría Pública",
+      "experience": "10 años en contabilidad corporativa.",
+      "skills": ["SAT", "ERP contable", "Conciliaciones", "Normas financieras"],
+      "observation": "Liliana es precisa, ordenada y cumple en tiempo con sus reportes."
+    },
+    "generalFunctions": [
+      "Llevar libros contables.",
+      "Elaborar estados financieros.",
+      "Preparar declaraciones fiscales."
+    ],
+    "specificFunctions": [
+      "Conciliaciones bancarias mensuales.",
+      "Depreciación de activos.",
+      "Análisis de cuentas por pagar y cobrar."
+    ],
+    "imageUrl": "https://placehold.co/100x100/FA8072/ffffff?text=LT"
+  },
+  {
+    "id": "14",
+    "name": "Tomás Ortega",
+    "position": "Chofer de Transporte",
+    "description": "Transporta mercancía entre plantas y clientes finales.",
+    "direction": "Z DIRECCION DE LOGISTICA",
+    "reportsTo": "Coordinador de Transporte",
+    "plant": "Planta 1-3",
+    "education": {
+      "degree": "Preparatoria terminada",
+      "experience": "12 años manejando unidades de carga pesada.",
+      "skills": [
+        "Manejo defensivo",
+        "Rutas seguras",
+        "Mantenimiento básico de unidades",
+        "Cumplimiento de bitácoras"
+      ],
+      "observation": "Tomás es puntual, prudente y conoce perfectamente la ruta."
+    },
+    "generalFunctions": [
+      "Transportar productos a tiempo.",
+      "Revisar condiciones del vehículo.",
+      "Cargar y descargar mercancía."
+    ],
+    "specificFunctions": [
+      "Verificar guías de entrega.",
+      "Reportar incidencias en ruta.",
+      "Cumplir normas de tránsito y seguridad."
+    ],
+    "imageUrl": "https://placehold.co/100x100/708090/ffffff?text=TO"
+  },
+  {
+    "id": "15",
+    "name": "Verónica Del Valle",
+    "position": "Especialista en Seguridad e Higiene",
+    "description": "Vela por la seguridad de los trabajadores y cumplimiento de normas.",
+    "direction": "GERENCIA DE SEGURIDAD CORPORATIVA",
+    "reportsTo": "Jefe de Seguridad e Higiene",
+    "plant": "Planta 7",
+    "education": {
+      "degree": "Ingeniería Ambiental",
+      "experience": "5 años en seguridad industrial y medio ambiente.",
+      "skills": [
+        "Normas STPS",
+        "Primeros auxilios",
+        "Simulacros",
+        "Brigadas de emergencia"
+      ],
+      "observation": "Verónica es rigurosa y comprometida con la seguridad del personal."
+    },
+    "generalFunctions": [
+      "Monitorear condiciones de trabajo.",
+      "Capacitar en seguridad laboral.",
+      "Supervisar uso de EPP."
+    ],
+    "specificFunctions": [
+      "Investigación de incidentes.",
+      "Documentación ante autoridades.",
+      "Seguimiento a programas de seguridad."
+    ],
+    "imageUrl": "https://placehold.co/100x100/2E8B57/ffffff?text=VV"
+  },
+  {
+    "id": "16",
+    "name": "Hugo Ramírez",
+    "position": "Auxiliar Administrativo",
+    "description": "Apoya en tareas administrativas y manejo documental.",
+    "direction": "GERENCIA ADMINISTRATIVA",
+    "reportsTo": "Jefe Administrativo",
+    "plant": "Planta 4",
+    "education": {
+      "degree": "Técnico en Administración",
+      "experience": "3 años en oficinas de planta.",
+      "skills": [
+        "Captura de datos",
+        "Redacción de oficios",
+        "Atención a proveedores",
+        "Archivar y clasificar"
+      ],
+      "observation": "Hugo es ágil y tiene buena actitud de servicio."
+    },
+    "generalFunctions": [
+      "Atención telefónica y archivo.",
+      "Soporte en compras y logística.",
+      "Redacción de documentos internos."
+    ],
+    "specificFunctions": [
+      "Captura de requisiciones.",
+      "Control de papelería.",
+      "Recepción de facturas."
+    ],
+    "imageUrl": "https://placehold.co/100x100/191970/ffffff?text=HR"
+  },
+  {
+    "id": "17",
+    "name": "Brenda Flores",
+    "position": "Ingeniera de Procesos",
+    "description": "Analiza y mejora procesos productivos de planta.",
+    "direction": "GERENCIA DE PLANTA HELICOIDAL",
+    "reportsTo": "Jefe de Mejora Continua",
+    "plant": "Planta 6",
+    "education": {
+      "degree": "Ingeniería de Procesos",
+      "experience": "5 años en mejora continua y eficiencia operativa.",
+      "skills": [
+        "Six Sigma",
+        "Kaizen",
+        "Diagramas de flujo",
+        "Indicadores de rendimiento"
+      ],
+      "observation": "Brenda siempre propone ideas innovadoras para optimizar."
+    },
+    "generalFunctions": [
+      "Analizar cuellos de botella.",
+      "Diseñar procesos eficientes.",
+      "Establecer KPIs operativos."
+    ],
+    "specificFunctions": [
+      "Mapeo de procesos productivos.",
+      "Documentación de procedimientos.",
+      "Evaluación de cambios de layout."
+    ],
+    "imageUrl": "https://placehold.co/100x100/800080/ffffff?text=BF"
+  },
+  {
+    "id": "18",
+    "name": "Jorge Salgado",
+    "position": "Abogado Corporativo",
+    "description": "Asesora jurídicamente en temas laborales, fiscales y contractuales.",
+    "direction": "DIRECCION RELACIONES INSTITUCIONALES",
+    "reportsTo": "Director Jurídico",
+    "plant": "Of. Corp.",
+    "education": {
+      "degree": "Licenciatura en Derecho",
+      "experience": "11 años en asesoría legal empresarial.",
+      "skills": [
+        "Redacción de contratos",
+        "Derecho laboral",
+        "Auditorías legales",
+        "Resolución de conflictos"
+      ],
+      "observation": "Jorge tiene gran criterio legal y soluciona conflictos complejos."
+    },
+    "generalFunctions": [
+      "Revisar contratos y convenios.",
+      "Dar asesoría jurídica interna.",
+      "Atender procesos legales."
+    ],
+    "specificFunctions": [
+      "Representación legal ante autoridades.",
+      "Capacitación legal a empleados.",
+      "Apoyo en negociaciones contractuales."
+    ],
+    "imageUrl": "https://placehold.co/100x100/B22222/ffffff?text=JS"
+  }
+]
